@@ -1,0 +1,61 @@
+{
+  "team": "Manchester United",
+  "season": "2026",
+  "teamChemistry": 100,
+  "teamMorale": 100,
+  "tactics": {
+    "formation": "4-2-3-1",
+    "style": "Attacking",
+    "pressing": "High",
+    "tempo": "Fast",
+    "passing": "Short"
+  },
+
+  "startingXI": [
+    {"name": "Lammens", "position": "GK", "morale": 100, "chemistry": 100},
+
+    {"name": "Dorgu", "position": "LB", "morale": 100, "chemistry": 100},
+    {"name": "De Ligt", "position": "CB", "morale": 100, "chemistry": 100},
+    {"name": "Lisandro Martinez", "position": "CB", "morale": 100, "chemistry": 100},
+    {"name": "Diogo Dalot", "position": "RB", "morale": 100, "chemistry": 100},
+
+    {"name": "Ugarte", "position": "CDM", "morale": 100, "chemistry": 100},
+    {"name": "Kone", "position": "CM", "morale": 100, "chemistry": 100},
+
+    {"name": "Bruno Fernandes", "position": "CAM", "morale": 100, "chemistry": 100, "captain": true, "leadership": 100},
+
+    {"name": "Mbeumo", "position": "RW", "morale": 100, "chemistry": 100},
+    {"name": "Cunha", "position": "LW", "morale": 100, "chemistry": 100},
+
+    {"name": "Sesko", "position": "ST", "morale": 100, "chemistry": 100}
+  ],
+
+  "bench": [
+    {"name": "Zirkzee", "position": "ST", "morale": 100, "chemistry": 100},
+    {"name": "Rasmus Hojlund", "position": "ST", "morale": 100, "chemistry": 100},
+    {"name": "Amad", "position": "RW", "morale": 100, "chemistry": 100},
+    {"name": "Mainoo", "position": "CM", "morale": 100, "chemistry": 100},
+    {"name": "Mount", "position": "CAM", "morale": 100, "chemistry": 100},
+    {"name": "Casemiro", "position": "CDM", "morale": 100, "chemistry": 100},
+    {"name": "Shaw", "position": "LB", "morale": 100, "chemistry": 100},
+    {"name": "Yoro", "position": "CB", "morale": 100, "chemistry": 100},
+    {"name": "Thwaites", "position": "CB", "morale": 100, "chemistry": 100},
+    {"name": "JJ Gabriel", "position": "CM", "morale": 100, "chemistry": 100},
+    {"name": "Collyer", "position": "CM", "morale": 100, "chemistry": 100},
+    {"name": "Chido Obi", "position": "ST", "morale": 100, "chemistry": 100},
+    {"name": "Vitek", "position": "GK", "morale": 100, "chemistry": 100},
+    {"name": "Lacy", "position": "RW", "morale": 100, "chemistry": 100}
+  ],
+
+  "relationships": [
+    {"pair": ["Bruno Fernandes", "Ugarte"], "level": "strong"},
+    {"pair": ["Bruno Fernandes", "Mbeumo"], "level": "strong"},
+    {"pair": ["Cunha", "Sesko"], "level": "strong"},
+    {"pair": ["De Ligt", "Martinez"], "level": "strong"},
+    {"pair": ["Dalot", "Amad"], "level": "strong"},
+    {"pair": ["Mainoo", "Kone"], "level": "strong"},
+    {"pair": ["Mount", "Fernandes"], "level": "strong"},
+    {"pair": ["Casemiro", "Ugarte"], "level": "strong"},
+    {"pair": ["Yoro", "De Ligt"], "level": "strong"}
+  ]
+}
